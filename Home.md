@@ -4,5 +4,10 @@ Welcome to the Fashion_Classification wiki!
 Lahiru Hewa Chamain and Alex Shakouri
 
 ## Description
-This is the website for the [Fashion Classification Challenge](https://www.kaggle.com/c/imaterialist-challenge-fashion-2018) on kaggle.
+This is the website for the [Fashion Classification Challenge](https://www.kaggle.com/c/imaterialist-challenge-fashion-2018) on kaggle.\
+
+<br>
+<img src="https://github.com/alexshakouri/Fashion_Classification/blob/master/Proposal.pdf"/>
+<br>
+
 
