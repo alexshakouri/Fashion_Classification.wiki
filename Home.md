@@ -1,7 +1,7 @@
 Welcome to the Fashion_Classification wiki!
 
 # Fashion Classification using CNN's
-Lahiru Hewa Chamain and Alex Shakouri
+Lahiru Chamain Hewa Gamage and Alex Shakouri
 
 ## Description
 This is the website for the [Fashion Classification Challenge](https://www.kaggle.com/c/imaterialist-challenge-fashion-2018) on kaggle.
